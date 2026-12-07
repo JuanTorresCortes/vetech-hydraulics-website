@@ -89,6 +89,8 @@ export const businessSchema = {
     { "@type": "City", name: "Plantersville, TX" },
     { "@type": "City", name: "Stagecoach, TX" },
     { "@type": "City", name: "Klein, TX" },
+    { "@type": "City", name: "Jersey Village, TX" },
+    { "@type": "City", name: "Willowbrook, TX" },
     { "@type": "City", name: "Pinehurst, TX" },
     { "@type": "City", name: "Huffman, TX" },
     { "@type": "City", name: "Cleveland, TX" },
