@@ -281,6 +281,21 @@ const CITY_CARDS = [
     slug: "splendora",
     text: "Serving Splendora and the US-59 corridor with cylinder repair for rural ag, land clearing, and dump truck equipment.",
   },
+  {
+    city: "Klein",
+    slug: "klein",
+    text: "Hydraulic cylinder repair for Klein construction crews, dump trucks, and commercial fleets along the SH-249 growth corridor.",
+  },
+  {
+    city: "Jersey Village",
+    slug: "jersey-village",
+    text: "Industrial and fleet hydraulic cylinder repair for Jersey Village operations near the US-290 and Beltway 8 corridor.",
+  },
+  {
+    city: "Willowbrook",
+    slug: "willowbrook",
+    text: "Cylinder repair for Willowbrook contractors, landscaping fleets, and commercial equipment along northwest Houston's SH-249 corridor.",
+  },
 ];
 
 const supportCards = [
@@ -482,7 +497,7 @@ export default function ServiceAreasOverview() {
         <Container maxWidth={false} disableGutters sx={innerContainerSx}>
           <Box sx={contentWidthSx}>
             <SectionTitle
-              eyebrow="16 CITIES SERVED"
+              eyebrow="19 CITIES SERVED"
               subtitle="Every city page is fully written with local equipment context, services, and FAQs specific to that area."
             >
               Our Service Areas
@@ -516,6 +531,152 @@ export default function ServiceAreasOverview() {
           </Box>
         </Container>
       </Section>
+
+      {/* ========================= CORRIDOR GROUPINGS ========================= */}
+      <AltSection sx={industrialAltSectionSx}>
+        <Container maxWidth={false} disableGutters sx={innerContainerSx}>
+          <Box sx={contentWidthSx}>
+            <SectionTitle
+              eyebrow="TWO CORRIDORS. ONE SHOP."
+              subtitle="Vetech Hydraulics sits at the center of two major equipment corridors — US-290 running east to west, and SH-249 running south into Houston."
+            >
+              How We Cover the Region
+            </SectionTitle>
+
+            <Grid container spacing={{ xs: 3, md: 4 }}>
+              {/* US-290 Corridor */}
+              <Grid item xs={12} md={6}>
+                <Box
+                  sx={{
+                    ...industrialCardSx,
+                    p: { xs: 3, md: 4 },
+                    height: "100%",
+                    position: "relative",
+                    overflow: "hidden",
+                    "&::before": {
+                      content: '""',
+                      position: "absolute",
+                      top: 0,
+                      left: 0,
+                      right: 0,
+                      height: 3,
+                      background: "linear-gradient(90deg, #CC0000 0%, rgba(204,0,0,0.4) 100%)",
+                    },
+                  }}
+                >
+                  <Typography sx={{ ...eyebrowSx, mb: 1.5 }}>US-290 CORRIDOR</Typography>
+                  <Typography
+                    component="h3"
+                    sx={{
+                      color: industrialColors.text,
+                      fontWeight: 700,
+                      fontSize: { xs: 20, md: 24 },
+                      mb: 1.5,
+                      lineHeight: 1.2,
+                    }}
+                  >
+                    East–West: Hempstead to North Houston
+                  </Typography>
+                  <Typography sx={{ ...bodyCopySx, mb: 2.5 }}>
+                    The US-290 corridor carries agriculture, construction, and logistics equipment across Waller County and northwest Harris County. We serve every community along this route.
+                  </Typography>
+                  <Box
+                    sx={{
+                      display: "flex",
+                      flexWrap: "wrap",
+                      gap: 1,
+                    }}
+                  >
+                    {["Hempstead", "Waller", "Rose Hill", "Stagecoach", "Magnolia", "Jersey Village"].map((city) => (
+                      <Box
+                        key={city}
+                        sx={{
+                          px: 1.5,
+                          py: 0.5,
+                          borderRadius: "2px",
+                          bgcolor: "rgba(204,0,0,0.12)",
+                          border: "1px solid rgba(204,0,0,0.3)",
+                          color: industrialColors.text,
+                          fontSize: { xs: 12, md: 13 },
+                          fontWeight: 700,
+                          letterSpacing: "0.04em",
+                        }}
+                      >
+                        {city}
+                      </Box>
+                    ))}
+                  </Box>
+                </Box>
+              </Grid>
+
+              {/* SH-249 Corridor */}
+              <Grid item xs={12} md={6}>
+                <Box
+                  sx={{
+                    ...industrialCardSx,
+                    p: { xs: 3, md: 4 },
+                    height: "100%",
+                    position: "relative",
+                    overflow: "hidden",
+                    "&::before": {
+                      content: '""',
+                      position: "absolute",
+                      top: 0,
+                      left: 0,
+                      right: 0,
+                      height: 3,
+                      background: "linear-gradient(90deg, #CC0000 0%, rgba(204,0,0,0.4) 100%)",
+                    },
+                  }}
+                >
+                  <Typography sx={{ ...eyebrowSx, mb: 1.5 }}>SH-249 CORRIDOR</Typography>
+                  <Typography
+                    component="h3"
+                    sx={{
+                      color: industrialColors.text,
+                      fontWeight: 700,
+                      fontSize: { xs: 20, md: 24 },
+                      mb: 1.5,
+                      lineHeight: 1.2,
+                    }}
+                  >
+                    North–South: Magnolia into Houston
+                  </Typography>
+                  <Typography sx={{ ...bodyCopySx, mb: 2.5 }}>
+                    The SH-249 tollway connects our Magnolia shop directly to Tomball, Klein, Willowbrook, and northwest Houston's dense commercial and industrial zones.
+                  </Typography>
+                  <Box
+                    sx={{
+                      display: "flex",
+                      flexWrap: "wrap",
+                      gap: 1,
+                    }}
+                  >
+                    {["Magnolia", "Tomball", "Klein", "Willowbrook", "Kohrville", "North Houston"].map((city) => (
+                      <Box
+                        key={city}
+                        sx={{
+                          px: 1.5,
+                          py: 0.5,
+                          borderRadius: "2px",
+                          bgcolor: "rgba(204,0,0,0.12)",
+                          border: "1px solid rgba(204,0,0,0.3)",
+                          color: industrialColors.text,
+                          fontSize: { xs: 12, md: 13 },
+                          fontWeight: 700,
+                          letterSpacing: "0.04em",
+                        }}
+                      >
+                        {city}
+                      </Box>
+                    ))}
+                  </Box>
+                </Box>
+              </Grid>
+            </Grid>
+          </Box>
+        </Container>
+      </AltSection>
 
       {/* ========================= MAP / SERVICE RADIUS ======================= */}
       <AltSection sx={industrialAltSectionSx}>
